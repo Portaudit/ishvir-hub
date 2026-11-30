@@ -7,10 +7,10 @@
 <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <meta property="og:title" content="Ishvir Jackpersad — Founder, Ishvir and Company (Pty) Ltd">
-<meta property="og:description" content="Founder and entity hub for Ishvir and Company (Pty) Ltd — the home of AuditAgent and TrustRail.">
+<meta property="og:description" content="Founder hub for Ishvir and Company (Pty) Ltd: TrustRail, Referee, Verifex, post-training practice runs and the How I see it guides.">
 <meta property="og:image" content="https://ishvir.xyz/assets/header.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="description" content="Founder and entity hub for Ishvir and Company (Pty) Ltd — home of AuditAgent and TrustRail.">
+<meta name="description" content="Founder hub for Ishvir and Company (Pty) Ltd: TrustRail, Referee, Verifex, post-training practice runs and the How I see it guides.">
 <style>
 :root{--bg:#070b14;--panel:#0d1524;--purple:#8b5cf6;--green:#34d399;--text:#e6edf7;--muted:#93a4bd}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -55,17 +55,21 @@ img.hero{width:100%;height:auto;max-height:272px;object-fit:cover;border-radius:
       <svg viewBox="0 0 56 56" role="img" aria-label="Feasibility note mark"><rect width="56" height="56" rx="12" fill="#1e2a44"/><path d="M17 12h16l8 8v24H17z" fill="none" stroke="#93a4bd" stroke-width="2.5" stroke-linejoin="round"/><path d="M33 12v8h8" fill="none" stroke="#93a4bd" stroke-width="2.5" stroke-linejoin="round"/><path d="M22 28h14M22 34h14M22 40h9" stroke="#93a4bd" stroke-width="2.5" stroke-linecap="round"/></svg>
       <div><b>Feasibility note</b><span>Can a program-derived address be a DvP settlement authority? The answer on devnet, with receipts.</span></div>
     </a>
+    <a class="site" href="https://github.com/Portaudit/mandate-toy-practice" target="_blank" rel="noopener noreferrer">
+      <svg viewBox="0 0 56 56" role="img" aria-label="Practice runs mark"><rect width="56" height="56" rx="12" fill="#2dd4aa"/><text x="28" y="38" text-anchor="middle" font-size="26" font-weight="700" fill="#052a22" font-family="ui-sans-serif,system-ui,Helvetica,Arial,sans-serif">Pt</text><rect x="6" y="43" width="44" height="3" fill="#052a22"/></svg>
+      <div><b>Post-training practice runs</b><span>LoRA fine-tunes of a small open-weight model on a toy order-checking task, with results and limits.</span></div>
+    </a>
     <a class="site" href="#why-solana">
       <svg viewBox="0 0 56 56" role="img" aria-label="Why Solana mark"><rect width="56" height="56" rx="12" fill="#a78bfa"/><text x="28" y="38" text-anchor="middle" font-size="26" font-weight="700" fill="#1b1033" font-family="ui-sans-serif,system-ui,Helvetica,Arial,sans-serif">Ww</text><rect x="6" y="43" width="44" height="3" fill="#1b1033"/></svg>
       <div><b>Why Solana, why now?</b><span>My own answer, after years in accounting and finance.</span></div>
     </a>
     <a class="site" href="#solana-is-home">
       <svg viewBox="0 0 56 56" role="img" aria-label="Solana is Home mark"><rect width="56" height="56" rx="12" fill="#1e2a44"/><path d="M13 29L28 16l15 13" fill="none" stroke="#93a4bd" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M18 27v15h20V27" fill="none" stroke="#93a4bd" stroke-width="2.5" stroke-linejoin="round"/><path d="M25 42v-8h6v8" fill="none" stroke="#93a4bd" stroke-width="2.5" stroke-linejoin="round"/></svg>
-      <div><b>Solana is Home</b><span>Spotlights on my Fall School classmates: who they are and what they built.</span></div>
+      <div><b>Solana is Home</b><span>What the Fall School meant to me. Classmate spotlights to come.</span></div>
     </a>
     <a class="site" href="how-i-see-it/">
       <svg viewBox="0 0 56 56" role="img" aria-label="How I see it mark"><rect width="56" height="56" rx="12" fill="#38bdf8"/><text x="28" y="38" text-anchor="middle" font-size="26" font-weight="700" fill="#04202e" font-family="ui-sans-serif,system-ui,Helvetica,Arial,sans-serif">Hi</text><rect x="6" y="43" width="44" height="3" fill="#04202e"/></svg>
-      <div><b>How I see it...</b><span>Free, vendor-neutral guides. One new guide every time a trend becomes pertinent.</span></div>
+      <div><b>How I see it...</b><span>Free, independent guides. So far: Solana Confidential Compute, and HRF's AI for Individual Rights program.</span></div>
     </a>
     <a class="site" href="#garbage-in">
       <svg viewBox="0 0 56 56" role="img" aria-label="Garbage in mark"><rect width="56" height="56" rx="12" fill="#fb7185"/><text x="28" y="38" text-anchor="middle" font-size="26" font-weight="700" fill="#3b0a14" font-family="ui-sans-serif,system-ui,Helvetica,Arial,sans-serif">Gi</text><rect x="6" y="43" width="44" height="3" fill="#3b0a14"/></svg>
@@ -79,7 +83,7 @@ img.hero{width:100%;height:auto;max-height:272px;object-fit:cover;border-radius:
         <span class="why-pt"><strong>Refusals are receipts.</strong> A refused settle still lands on chain, costs the 5,000-lamport fee and stays there for anyone to check: error 3012 for an unregistered trade, 6012 for a revoked credential. 56 devnet signatures, 6 refusals, all in the repo.</span>
         <span class="why-pt"><strong>The settlement layer is public.</strong> The Solana Foundation's DvP program swaps two tokens atomically, and Cantina reviewed it in May 2026. I did not change a line of it. Referee sits beside it.</span>
         <span class="why-pt"><strong>Why now.</strong> DvP is being built in the open: as of 19 October 2026 it has open pull requests for confidential settlement and Token-2022 mint extensions. A settlement authority that is a key somebody holds is the part I wanted to take out, and replacing it with rules is possible today. That is my read, not a claim about anyone's roadmap.</span>
-        <span class="why-pt">Devnet only, unaudited. Receipts: <a href="https://thereferee.xyz" style="color:inherit">thereferee.xyz</a> and docs/RECEIPTS.md.</span>
+        <span class="why-pt">Devnet only, unaudited. Receipts: <a href="https://thereferee.xyz" style="color:inherit">thereferee.xyz</a> and <a href="https://github.com/Portaudit/referee/blob/main/docs/RECEIPTS.md" target="_blank" rel="noopener noreferrer" style="color:inherit">docs/RECEIPTS.md</a>.</span>
       </div>
     </div>
     <div class="site why" id="why-solana">
@@ -109,16 +113,17 @@ img.hero{width:100%;height:auto;max-height:272px;object-fit:cover;border-radius:
         <span>On the term "AI slop", and who owns the output.</span>
         <span class="why-pt"><strong>The model can be wrong.</strong> It can state something false with confidence. That is a known limit, and it is why a person has to read what it writes.</span>
         <span class="why-pt"><strong>Whoever publishes it owns it.</strong> Output that nobody checked, or that the publisher did not understand well enough to fix, is what usually gets called slop. Checking takes knowledge of the subject, and a model cannot supply that for the person who publishes.</span>
-        <span class="why-pt"><strong>What I do.</strong> I pick an area of my own interest, build up my own knowledge, use AI to augment my research and to draft, and I say so on every guide. I check claims against their sources and the wider field, and against my own understanding, link those sources and then publish..</span>
+        <span class="why-pt"><strong>What I do.</strong> I pick an area of my own interest, build up my own knowledge, use AI to augment my research and to draft, and I say so on every guide. I check claims against their sources and the wider field, and against my own understanding, link those sources and then publish.</span>
       </div>
     </div>
   </div>
   <nav class="more" aria-label="More about this work">
     <a href="how-i-build">How I build</a>
-<a href="how-i-see-it">How I see it</a>
+    <a href="how-i-see-it">How I see it</a>
     <a href="security">Security checks</a>
     <a href="https://github.com/Portaudit/referee/graphs/contributors?from=7%2F11%2F2026" target="_blank" rel="noopener noreferrer">Contributor stats</a>
     <a href="https://github.com/Portaudit/referee#how-this-was-built" target="_blank" rel="noopener noreferrer">How Referee was built</a>
+    <a href="https://x.com/1shvir" target="_blank" rel="noopener noreferrer">X: @1shvir</a>
     <a href="mailto:ish@ishvir.xyz">ish@ishvir.xyz</a>
   </nav>
   <img class="footer-art" src="assets/footer-art.png" alt="Sentinel artwork — © Ishvir and Company (Pty) Ltd">
